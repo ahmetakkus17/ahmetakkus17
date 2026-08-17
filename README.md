@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Ahmet 👋
 
-<!--
-**ahmetakkus17/ahmetakkus17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Industrial Engineering Student
 
-Here are some ideas to get you started:
+I'm a 3rd-year Industrial Engineering student interested in Python, data analysis, optimization and artificial intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Skills
+
+- Python
+- C / C++
+- Excel
+- AutoCAD
+- Data Analysis
+- Machine Learning
+- Production Optimization
+
+### 📌 Projects
+
+- Python Sales Analysis
+- Production Optimization
+- Customer Churn Prediction
+
+### 🎯 Interests
+
+- Artificial Intelligence
+- Data Science
+- Optimization
+- Industrial Engineering
+- Software Development
+
+I'm continuously improving my programming and analytical skills by building practical projects.
